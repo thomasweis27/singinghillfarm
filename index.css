@@ -184,13 +184,13 @@
 .home-slider-slide1 {
   display: flex;
   background-size: cover;
-  background-image: url("public/3452eeee-973d-4b55-b5f0-8656bba96182_1_105_c%20(2)-1000w.jpeg");
+  background-image: url("public/home_slider_1.jpeg");
 }
  
 .home-slider-slide2 {
   display: flex;
   background-size: 100%;
-  background-image: url('https://images.unsplash.com/photo-1697384333613-de519c7367c4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTMyMXwwfDF8cmFuZG9tfHx8fHx8fHx8MTY5OTk3NzAzN3w&ixlib=rb-4.0.3&q=80&w=1000');
+  background-image: url("public/home_slider_2.png");
 }
  
 .home-slider-slide3 {
