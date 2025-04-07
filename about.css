@@ -158,6 +158,24 @@
   }
 }
 
+.our-flock-section-title1 {
+  gap: 24px;
+  width: auto;
+  display: flex;
+  max-width: 900px;
+  align-items: left;
+  flex-shrink: 0;
+  flex-direction: column;
+}
+
+.our-flock-text10 {
+  text-align: left;
+}
+
+.our-flock-text11 {
+  text-align: center;
+}
+
 .features17-wrapper-adbd {
   display: contents;
 }
