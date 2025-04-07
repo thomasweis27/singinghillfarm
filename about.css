@@ -1,3 +1,243 @@
+.features17-wrapper {
+  display: contents;
+}
+ 
+.features17-layout349 {
+  display: flex;
+  overflow: hidden;
+  position: relative;
+  align-items: center;
+  flex-direction: column;
+}
+ 
+.features17-max-width {
+  gap: var(--dl-layout-space-fiveunits);
+  display: flex;
+  align-items: center;
+}
+ 
+.features17-image-container {
+  flex: 1;
+  display: flex;
+  position: relative;
+  align-items: center;
+}
+ 
+.features17-content1 {
+  gap: 24px;
+  flex: 1;
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.features17-section-title {
+  gap: 24px;
+  display: flex;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.features17-content2 {
+  gap: 24px;
+  display: flex;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.about-fragment1 {
+  display: contents;
+}
+ 
+.about-text10 {
+  display: inline-block;
+}
+ 
+.about-fragment2 {
+  display: contents;
+}
+ 
+.about-text11 {
+  display: inline-block;
+}
+ 
+.about-fragment3 {
+  display: contents;
+}
+ 
+.about-text12 {
+  display: inline-block;
+}
+ 
+@media(max-width: 991px) {
+  .features17-max-width {
+    gap: 32px;
+    flex-direction: column;
+  }
+}
+
+.features18-wrapper {
+  display: contents;
+}
+ 
+.features18-layout349 {
+  display: flex;
+  overflow: hidden;
+  position: relative;
+  align-items: center;
+  flex-direction: column;
+}
+ 
+.features18-max-width {
+  gap: var(--dl-layout-space-fiveunits);
+  display: flex;
+  align-items: center;
+}
+ 
+.features18-content1 {
+  gap: 24px;
+  flex: 1;
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.features18-section-title {
+  gap: 24px;
+  display: flex;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.features18-content2 {
+  gap: 24px;
+  display: flex;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.features18-image-container {
+  flex: 1;
+  display: flex;
+  position: relative;
+  align-items: center;
+}
+ 
+.about-fragment4 {
+  display: contents;
+}
+ 
+.about-text13 {
+  display: inline-block;
+}
+ 
+.about-fragment5 {
+  display: contents;
+}
+ 
+.about-text14 {
+  display: inline-block;
+}
+ 
+.about-fragment6 {
+  display: contents;
+}
+ 
+.about-text15 {
+  display: inline-block;
+}
+ 
+@media(max-width: 991px) {
+  .features18-max-width {
+    gap: 32px;
+    flex-direction: column-reverse;
+  }
+}
+
+.features17-wrapper-adbd {
+  display: contents;
+}
+ 
+.features17-layout3491 {
+  display: flex;
+  overflow: hidden;
+  position: relative;
+  align-items: center;
+  flex-direction: column;
+}
+ 
+.features17-max-width1 {
+  gap: var(--dl-layout-space-fiveunits);
+  display: flex;
+  align-items: center;
+}
+ 
+.features17-image-container1 {
+  flex: 1;
+  display: flex;
+  position: relative;
+  align-items: center;
+}
+ 
+.features17-content3 {
+  gap: 24px;
+  flex: 1;
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.features17-section-title1 {
+  gap: 24px;
+  display: flex;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.features17-content4 {
+  gap: 24px;
+  display: flex;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.about-fragment7 {
+  display: contents;
+}
+ 
+.about-text16 {
+  display: inline-block;
+}
+ 
+.about-fragment8 {
+  display: contents;
+}
+ 
+.about-text17 {
+  display: inline-block;
+}
+ 
+.about-fragment9 {
+  display: contents;
+}
+ 
+.about-text18 {
+  display: inline-block;
+}
+ 
+@media(max-width: 991px) {
+  .features17-max-width1 {
+    gap: 32px;
+    flex-direction: column;
+  }
+}
+
 .about-container1 {
   width: 100%;
   height: auto;
@@ -23,7 +263,7 @@
   background-color: var(--dl-color-gray-white);
 }
  
-.about-image2 {
+.about-image {
   width: 200px;
   align-self: center;
   object-fit: cover;
@@ -139,43 +379,76 @@
   margin-bottom: var(--dl-layout-space-unit);
 }
  
-.about-container3 {
-  display: flex;
-  margin-top: var(--dl-layout-space-doubleunit);
-  align-items: center;
-  padding-top: var(--dl-layout-space-doubleunit);
-  margin-bottom: var(--dl-layout-space-doubleunit);
-  flex-direction: column;
-  padding-bottom: var(--dl-layout-space-doubleunit);
-  justify-content: center;
-  background-color: #D9D9D9;
+.about-fragment1 {
+  display: contents;
 }
  
-.about-heading2 {
-  color: rgb(4, 4, 4);
-  display: flex;
-  align-self: center;
-  text-align: center;
-  align-items: center;
-  margin-left: var(--dl-layout-space-doubleunit);
-  margin-right: var(--dl-layout-space-doubleunit);
-  justify-content: center;
-  background-color: #D9D9D9;
+.about-text10 {
+  display: inline-block;
 }
  
-.about-container4 {
-  display: flex;
-  margin-top: var(--dl-layout-space-fourunits);
-  align-items: center;
-  margin-bottom: var(--dl-layout-space-fourunits);
-  flex-direction: column;
-  justify-content: center;
-  background-color: #f1f1f1;
+.about-fragment2 {
+  display: contents;
 }
  
-.about-image3 {
-  width: 200px;
-  object-fit: cover;
+.about-text11 {
+  display: inline-block;
+}
+ 
+.about-fragment3 {
+  display: contents;
+}
+ 
+.about-text12 {
+  display: inline-block;
+}
+ 
+.about-fragment4 {
+  display: contents;
+}
+ 
+.about-text13 {
+  display: inline-block;
+}
+ 
+.about-fragment5 {
+  display: contents;
+}
+ 
+.about-text14 {
+  display: inline-block;
+}
+ 
+.about-fragment6 {
+  display: contents;
+}
+ 
+.about-text15 {
+  display: inline-block;
+}
+ 
+.about-fragment7 {
+  display: contents;
+}
+ 
+.about-text16 {
+  display: inline-block;
+}
+ 
+.about-fragment8 {
+  display: contents;
+}
+ 
+.about-text17 {
+  display: inline-block;
+}
+ 
+.about-fragment9 {
+  display: contents;
+}
+ 
+.about-text18 {
+  display: inline-block;
 }
  
 .about-footer4 {
@@ -225,7 +498,7 @@
   height: 85px;
 }
  
-.about-container5 {
+.about-container3 {
   flex: 0 0 auto;
   width: auto;
   height: auto;
@@ -241,10 +514,7 @@
     flex-direction: column;
     justify-content: center;
   }
-  .about-heading1 {
-    text-align: center;
-  }
-  .about-heading2 {
+  .about-heading {
     text-align: center;
   }
   .about-logo {
