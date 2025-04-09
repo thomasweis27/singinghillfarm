@@ -86,6 +86,12 @@
   margin-right: var(--dl-layout-space-tripleunit);
 }
  
+/*Use this for issues with pushing*/
+body {
+  all: unset;
+}
+
+
 .faq-section {
   max-width: 800px;
   margin: 4rem auto;
