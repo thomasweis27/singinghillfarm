@@ -91,6 +91,10 @@ body {
   all: unset;
 }
 
+head {
+  all: unset;
+}
+
 
 .faq-section {
   max-width: 800px;
