@@ -178,32 +178,34 @@
     ></script>
     <script>
       document.querySelectorAll('.faq-question').forEach(button => {
-        button.addEventListener('click', () => {
-          const answer = button.nextElementSibling;
-          const icon = button.querySelector('.icon');
-          answer.classList.toggle('open');
-          icon.textContent = answer.classList.contains('open') ? '−' : '+';
-        });
+      button.addEventListener('click', () => {
+        const answer = button.nextElementSibling;
+        const icon = button.querySelector('.icon');
+        
+        answer.classList.toggle('open');
+        icon.textContent = answer.classList.contains('open') ? '−' : '+';
       });
+    });
     </script>
     <script>
-      document.addEventListener("DOMContentLoaded", function () {
-        const burgerMenu = document.querySelector('[data-role="BurgerMenu"]');
-        const mobileMenu = document.querySelector('[data-role="MobileMenu"]');
-        const closeMenu = document.querySelector('[data-role="CloseMobileMenu"]');
-    
-        if (burgerMenu && mobileMenu) {
-          burgerMenu.addEventListener("click", function () {
-            mobileMenu.classList.add("active");
-          });
-        }
-    
-        if (closeMenu) {
-          closeMenu.addEventListener("click", function () {
-            mobileMenu.classList.remove("active");
-          });
+      document.querySelectorAll('.faq-question').forEach(button => {
+      button.addEventListener('click', () => {
+        const allAnswers = document.querySelectorAll('.faq-answer');
+        const allIcons = document.querySelectorAll('.faq-question .icon');
+
+        const answer = button.nextElementSibling;
+        const icon = button.querySelector('.icon');
+
+        allAnswers.forEach(a => a.classList.remove('open'));
+        allIcons.forEach(i => i.textContent = '+');
+
+        const isOpen = answer.classList.contains('open');
+        if (!isOpen) {
+          answer.classList.add('open');
+          icon.textContent = '−';
         }
       });
+    });
     </script>        
   </body>
 </html>
