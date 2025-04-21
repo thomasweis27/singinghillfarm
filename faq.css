@@ -95,6 +95,10 @@ head {
   all: unset;
 }
 
+.faq-video {
+  width: 950px;
+  height: 482px;
+}
 
 .faq-section {
   max-width: 800px;
