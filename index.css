@@ -208,19 +208,32 @@
 .home-slider-pagination {
   display: block;
 }
+
+.footer-image-container {
+  display: flex;
+  justify-content: center;
+  margin-top: -150px;     /* Pull image upward */
+  margin-bottom: 0;      /* Remove space below */
+  padding-bottom: 0;
+}
+
+.footer-image {
+  width: 450px; /* Adjust size as needed */
+  height: auto;
+}
+
  
 .home-footer4 {
   gap: 80px;
   width: 100%;
   height: auto;
   display: flex;
-  padding: var(--dl-layout-space-fiveunits);
+  padding: var(--dl-layout-space-fiveunits) var(--dl-layout-space-fiveunits) 0; /* No bottom padding */
   overflow: hidden;
   position: relative;
   align-items: center;
   flex-shrink: 0;
   flex-direction: column;
-  justify-content: center;
   background-color: #D9D9D9;
 }
  
