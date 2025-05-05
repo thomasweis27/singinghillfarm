@@ -181,6 +181,11 @@
   min-height: 300px;
 }
  
+h1 {
+  font-weight: normal;
+}
+
+
 .home-slider-slide1 {
   display: flex;
   background-size: cover;
