@@ -121,6 +121,65 @@
   height: 24px;
 }
  
+.contact-main-layout {
+  display: flex;
+  flex-direction: row;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.contact-left-column {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 300px;
+}
+
+.contact-video {
+  flex: 1;
+  min-width: 300px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.reserve-now-iframe {
+  width: 882px;
+  height: 542px;
+}
+
+.contact-flex-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 2rem;
+  margin: 2rem 0;
+}
+
+.contact-left-column {
+  flex: 1 1 60%;
+  min-width: 300px;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.contact-video {
+  flex: 1 1 35%;
+  min-width: 280px;
+}
+
+.our-flock-video {
+  width: 100%;
+  height: auto;
+  max-height: 400px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  object-fit: cover;
+}
+
+
 .contact-links-container2 {
   display: flex;
   align-items: flex-start;

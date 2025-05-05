@@ -7,6 +7,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta charset="utf-8" />
     <meta property="twitter:card" content="summary_large_image" />
+    
+
 
     <style data-tag="reset-style-sheet">
       html {  line-height: 1.15;}body {  margin: 0;}* {  box-sizing: border-box;  border-width: 0;  border-style: solid;  -webkit-font-smoothing: antialiased;}p,li,ul,pre,div,h1,h2,h3,h4,h5,h6,figure,blockquote,figcaption {  margin: 0;  padding: 0;}button {  background-color: transparent;}button,input,optgroup,select,textarea {  font-family: inherit;  font-size: 100%;  line-height: 1.15;  margin: 0;}button,select {  text-transform: none;}button,[type="button"],[type="reset"],[type="submit"] {  -webkit-appearance: button;  color: inherit;}button::-moz-focus-inner,[type="button"]::-moz-focus-inner,[type="reset"]::-moz-focus-inner,[type="submit"]::-moz-focus-inner {  border-style: none;  padding: 0;}button:-moz-focus,[type="button"]:-moz-focus,[type="reset"]:-moz-focus,[type="submit"]:-moz-focus {  outline: 1px dotted ButtonText;}a {  color: inherit;  text-decoration: inherit;}input {  padding: 2px 4px;}img {  display: block;}details {  display: block;  margin: 0;  padding: 0;}summary::-webkit-details-marker {  display: none;}[data-thq="accordion"] [data-thq="accordion-content"] {  max-height: 0;  overflow: hidden;  transition: max-height 0.3s ease-in-out;  padding: 0;}[data-thq="accordion"] details[data-thq="accordion-trigger"][open] + [data-thq="accordion-content"] {  max-height: 1000vh;}details[data-thq="accordion-trigger"][open] summary [data-thq="accordion-icon"] {  transform: rotate(180deg);}html { scroll-behavior: smooth  }
@@ -101,31 +103,77 @@
             </div>
           </div>
         </div>
-        <div class="contact-container3 thq-section-padding">
-          <div class="contact-max-width1 thq-section-max-width">
-            <div class="contact-content1 thq-flex-row">
-              <div class="contact-container4">
-                <div class="contact-content2">
-                  <h2 class="thq-heading-2">Irish Hills, MI</h2>
-                  <p class="thq-body-large">
-                    Nestled in the rolling landscape of southern Michigan, Irish
-                    Hills is known for its scenic beauty, historic charm, and
-                    tranquil countryside. With its winding roads, shimmering
-                    lakes, and lush green hills, it's a peaceful retreat that
-                    perfectly complements the rhythms of farm life.
-                  </p>
-                </div>
-              </div>
-              <div class="contact-container5">
-                <iframe
-                  src='https://www.google.com/maps/embed?pb=!1m10!1m8!1m3!1d112706.2621058647!2d-84.2141604560867!3d42.071121835934!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sus!4v1743990543563!5m2!1sen!2sus" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade'
-                  title="Map"
-                  class="contact-iframe"
-                ></iframe>
-              </div>
-            </div>
+              
+        <style>
+          .contact-flex-row {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 2rem;
+            padding: 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+          }
+        
+          .contact-left-column,
+          .contact-video {
+            flex: 1 1 45%;
+            min-width: 300px;
+          }
+        
+          .contact-left-column iframe {
+            width: 100%;
+            height: 400px;
+            border: none;
+            border-radius: 8px;
+          }
+        
+          .contact-left-column p,
+          .contact-left-column h3 {
+            margin-top: 1rem;
+          }
+        
+          .our-flock-video {
+            width: 100%;
+            max-height: 80vh; /* Allow it to grow vertically */
+            aspect-ratio: 9 / 16;
+            object-fit: cover;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+          }
+
+        
+          @media (max-width: 768px) {
+            .contact-flex-row {
+              flex-direction: column;
+              padding: 1rem;
+            }
+          }
+        </style>
+        
+        <div class="contact-flex-row">
+          <div class="contact-left-column">
+            <h2>Irish Hills, Michigan</h2>
+            <p>
+              Nestled in the rolling landscape of southern Michigan, Irish Hills is known for its scenic beauty,
+              historic charm, and tranquil countryside. With its winding roads, shimmering lakes, and lush green
+              hills, it's a peaceful retreat that perfectly complements the rhythms of farm life.
+            </p>
+            <iframe 
+              src="https://www.google.com/maps/embed?pb=!1m10!1m8!1m3!1d112706.2621058647!2d-84.2141604560867!3d42.071121835934!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sus!4v1743990543563!5m2!1sen!2sus&quot" 
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+          <div class="contact-video">
+            <video src="public/sheepWalking.mp4" autoplay muted loop class="our-flock-video" playsinline></video>
           </div>
         </div>
+
+              
+              
+      
         <div class="contact-contact5 thq-section-padding">
           <div class="thq-section-max-width thq-flex-row contact-max-width2">
             <div class="contact-content3 thq-flex-column">
@@ -138,55 +186,14 @@
                 <span class="thq-body-small">
                   We'll get back to you as soon as possible.<br><br>
                 </span>
-                <h2 class="thq-heading-2">Know what you want?</h2>
-                <span class="thq-body-large">
-                  Reserve exactly what you are looking for through our
-                   <a href="/reserve-now.html" target="_blank" rel="noopener noreferrer" style="color: blue;"> reservation forum.</a>
-                  <br>Place an order and we'll reach out to you as soon as possible to confirm details. 
-                </span>
               </div>
               <div class="contact-contact-info thq-flex-column">
               </div>
             </div>
-            <form class="contact-form">
-              <div class="contact-input1">
-                <label for="contact-form-2-name" class="thq-body-small">
-                  Name
-                </label>
-                <input
-                  type="text"
-                  id="contact-form-2-name"
-                  placeholder="Name"
-                  class="contact-text-input1 thq-input"
-                />
-              </div>
-              <div class="contact-input2">
-                <label for="contact-form-2-email" class="thq-body-small">
-                  Email
-                </label>
-                <input
-                  type="email"
-                  id="contact-form-2-email"
-                  required="true"
-                  placeholder="Email"
-                  class="contact-text-input2 thq-input"
-                />
-              </div>
-              <div class="contact-input3">
-                <label for="contact-form-2-message" class="thq-body-small">
-                  Message
-                </label>
-                <textarea
-                  id="contact-form-2-message"
-                  rows="3"
-                  placeholder="Enter your message"
-                  class="contact-textarea thq-input"
-                ></textarea>
-              </div>
-              <button type="submit" class="contact-button thq-button-filled">
-                <span class="thq-body-small">Submit</span>
-              </button>
-            </form>
+          <iframe
+          src="https://docs.google.com/forms/d/e/1FAIpQLSe-_vcFNE8n9PnahyTh5d9IAfMB_byr2osIKJhQeWmwT7UnIg/viewform?usp=dialog"
+          class="reserve-now-iframe"
+          ></iframe>
           </div>
         </div>
         <footer class="contact-footer4 thq-section-padding">
