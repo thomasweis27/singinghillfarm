@@ -185,6 +185,12 @@ h1 {
   font-weight: normal;
 }
 
+.swiper-button-prev,
+.swiper-button-next {
+  color: red;
+}
+
+
 
 .home-slider-slide1 {
   display: flex;
