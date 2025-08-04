@@ -340,3 +340,71 @@ h1 {
     width: 100%;
   }
 }
+
+.home-footer-row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  flex-wrap: wrap;
+  width: 100%;
+  padding: .5rem 0;
+  gap: 1rem; /* Optional: spacing between text and flower */
+}
+
+
+/* Make sure .home-content layout is not affected */
+.home-content {
+  gap: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: var(--dl-layout-space-fourunits);
+  flex-shrink: 0;
+}
+
+/* Footer image behavior */
+.footer-image-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin: 0; /* Remove negative margins */
+  padding: 0;
+  height: 100%;
+}
+
+.footer-image {
+  width: 450px;
+  height: auto;
+  object-fit: contain;
+  display: block;
+}
+
+/* Large screens: Centered */
+@media (min-width: 950px) {
+  .footer-image-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 1;
+    min-width: 250px;
+  }
+}
+
+/* Medium screens: Left-aligned */
+@media (min-width: 875px) and (max-width: 950px) {
+  .footer-image-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 1;
+    min-width: 250px;
+  }
+}
+
+/* Small screens: Hide it */
+@media (max-width: 875px) {
+  .footer-image-container {
+    display: none;
+  }
+}

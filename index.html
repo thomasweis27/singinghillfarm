@@ -58,6 +58,21 @@
       href="https://unpkg.com/@teleporthq/teleport-custom-scripts/dist/style.css"
     />
   </head>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      const burger = document.querySelector('[data-role="BurgerMenu"]');
+      const menu = document.querySelector('[data-role="MobileMenu"]');
+      const close = document.querySelector('[data-role="CloseMobileMenu"]');
+  
+      burger?.addEventListener("click", () => {
+        menu.style.display = "flex";
+      });
+  
+      close?.addEventListener("click", () => {
+        menu.style.display = "none";
+      });
+    });
+  </script>  
   <body>
     <link rel="stylesheet" href="./style.css" />
     <div>
@@ -98,10 +113,11 @@
               </div>
             </div>
             <div class="home-links-container2">
-              <span class="home-link16 Navbar-Link">About</span>
-              <span class="home-link17 Navbar-Link">Experience</span>
-              <span class="home-link18 Navbar-Link">Portofolio</span>
-              <span class="Navbar-Link">Contact</span>
+              <a href="/index.html" class="home-link10 Navbar-Link">HOME</a>
+              <a href="/about.html" class="home-link11 Navbar-Link">ABOUT</a>
+              <a href="/our-flock.html" class="home-link12 Navbar-Link">OUR FLOCK</a>
+              <a href="/faq.html" class="home-link13 Navbar-Link">FAQ</a>
+              <a href="/contact.html" class="home-link14 Navbar-Link">CONTACT</a>
             </div>
           </div>
         </div>
@@ -137,16 +153,16 @@
           <style>
             .swiper-button-prev,
             .swiper-button-next {
-              color: red; /* Change to your desired color */
+              color: rgb(0, 140, 255); /* Change to your desired color */
             }
           
             .swiper-pagination-bullet {
-              background: red; /* Inactive bullets */
+              background: rgb(0, 140, 255); /* Inactive bullets */
               opacity: 0.5;
             }
           
             .swiper-pagination-bullet-active {
-              background: red; /* Active bullet */
+              background: rgb(0, 140, 255); /* Active bullet */
               opacity: 1;
             }
           </style>
@@ -177,7 +193,7 @@
           Selling sustainably raised  quality freezer meat and breeding stock rams and ewes.<br><br>
         </h2>
         <footer class="home-footer4 thq-section-padding">
-          <div class="home-max-width thq-section-max-width">
+          <div class="home-max-width thq-section-max-width home-footer-row">
             <div class="home-content">
               <div class="home-logo">
                 <img
@@ -190,16 +206,16 @@
                 <span>Todd &amp; Kristi Butler</span>
                 <span>Irish Hills, Michigan</span>
                 <a href="/contact.html" target="_blank" rel="noopener noreferrer" style="color: blue;"> Contact Us</a>
-                </div>
               </div>
-              <div class="footer-image-container">
-                <img src="public/flowers.png" alt="Footer Logo" class="footer-image">
-              </div>
+            </div>
+            <div class="footer-image-container">
+              <img src="public/flowers.png" alt="Footer Logo" class="footer-image">
             </div>
           </div>
         </footer>
+        
+       </div>
       </div>
-    </div>
     <script
       defer=""
       src="https://unpkg.com/@teleporthq/teleport-custom-scripts"
