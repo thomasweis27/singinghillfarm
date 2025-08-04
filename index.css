@@ -388,6 +388,7 @@ h1 {
     justify-content: center;
     flex: 1;
     min-width: 250px;
+    padding-bottom: 20px
   }
 }
 
@@ -399,6 +400,7 @@ h1 {
     justify-content: center;
     flex: 1;
     min-width: 250px;
+    padding-bottom: 20px
   }
 }
 
@@ -407,4 +409,21 @@ h1 {
   .footer-image-container {
     display: none;
   }
+}
+
+
+.home-links-mobile-menu {
+  position: absolute;
+  top: 60px; /* Adjust to your header height */
+  left: 0;
+  background-color: #f0f0f0;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+  padding: 16px;
+  border-radius: 8px;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  width: max-content;
+  height: auto; /* Important: auto-height instead of 100% */
 }

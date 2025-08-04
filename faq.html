@@ -54,6 +54,22 @@
       href="https://unpkg.com/@teleporthq/teleport-custom-scripts/dist/style.css"
     />
   </head>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      const burger = document.querySelector('[data-role="BurgerMenu"]');
+      const menu = document.querySelector('[data-role="MobileMenu"]');
+      const close = document.querySelector('[data-role="CloseMobileMenu"]');
+  
+      burger?.addEventListener("click", () => {
+        menu.style.display = "flex";
+      });
+  
+      close?.addEventListener("click", () => {
+        menu.style.display = "none";
+      });
+    });
+  </script>
+  
   <body>
     <link rel="stylesheet" href="./style.css" />
     <div>
@@ -84,11 +100,6 @@
           </div>
           <div data-role="MobileMenu" class="faq-mobile-menu">
             <div class="faq-container11">
-              <img
-                alt="Logo"
-                src="public/screenshot_2025-03-07_112854-removebg-preview-200h.png"
-                class="faq-image"
-              />
               <div data-role="CloseMobileMenu" class="faq-close-menu">
                 <svg viewBox="0 0 1024 1024" class="faq-icon12">
                   <path
@@ -98,12 +109,12 @@
               </div>
             </div>
             <div class="faq-links-container2">
-              <a href="/index.html" class="faq-link16 Navbar-Link">HOME</a>
-              <a href="/about.html" class="faq-link17 Navbar-Link">ABOUT</a>
-              <a href="/our-flock.html" class="faq-link18 Navbar-Link">OUR FLOCK</a>
-              <a href="/faq.html" class="faq-link19 Navbar-Link">FAQ</a>
-              <a href="/contact.html" class="faq-link20 Navbar-Link">CONTACT</a>
-            </div>
+              <a href="/index.html" class="faq-link10 Navbar-Link">HOME</a>
+              <a href="/about.html" class="faq-link11 Navbar-Link">ABOUT</a>
+              <a href="/our-flock.html" class="faq-link12 Navbar-Link">OUR FLOCK</a>
+              <a href="/faq.html" class="faq-link13 Navbar-Link">FAQ</a>
+              <a href="/contact.html" class="faq-link14 Navbar-Link">CONTACT</a>
+              </div>
           </div>
         </div>
         <video

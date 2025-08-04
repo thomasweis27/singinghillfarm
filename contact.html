@@ -56,6 +56,21 @@
       href="https://unpkg.com/@teleporthq/teleport-custom-scripts/dist/style.css"
     />
   </head>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      const burger = document.querySelector('[data-role="BurgerMenu"]');
+      const menu = document.querySelector('[data-role="MobileMenu"]');
+      const close = document.querySelector('[data-role="CloseMobileMenu"]');
+  
+      burger?.addEventListener("click", () => {
+        menu.style.display = "flex";
+      });
+  
+      close?.addEventListener("click", () => {
+        menu.style.display = "none";
+      });
+    });
+  </script>
   <body>
     <link rel="stylesheet" href="./style.css" />
     <div>
@@ -86,7 +101,6 @@
           </div>
           <div data-role="MobileMenu" class="contact-mobile-menu">
             <div class="contact-container2">
-              <span class="Card-Heading contact-heading">Logo</span>
               <div data-role="CloseMobileMenu" class="contact-close-menu">
                 <svg viewBox="0 0 1024 1024" class="contact-icon12">
                   <path
@@ -96,10 +110,11 @@
               </div>
             </div>
             <div class="contact-links-container2">
-              <span class="contact-link16 Navbar-Link">About</span>
-              <span class="contact-link17 Navbar-Link">Experience</span>
-              <span class="contact-link18 Navbar-Link">Home</span>
-              <span class="Navbar-Link">Contact</span>
+              <a href="/index.html" class="contact-link10 Navbar-Link">HOME</a>
+              <a href="/about.html" class="contact-link11 Navbar-Link">ABOUT</a>
+              <a href="/our-flock.html" class="contact-link12 Navbar-Link">OUR FLOCK</a>
+              <a href="/faq.html" class="contact-link13 Navbar-Link">FAQ</a>
+              <a href="/contact.html" class="contact-link14 Navbar-Link">CONTACT</a>
             </div>
           </div>
         </div>

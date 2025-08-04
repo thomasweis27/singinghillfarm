@@ -56,6 +56,22 @@
       href="https://unpkg.com/@teleporthq/teleport-custom-scripts/dist/style.css"
     />
   </head>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      const burger = document.querySelector('[data-role="BurgerMenu"]');
+      const menu = document.querySelector('[data-role="MobileMenu"]');
+      const close = document.querySelector('[data-role="CloseMobileMenu"]');
+  
+      burger?.addEventListener("click", () => {
+        menu.style.display = "flex";
+      });
+  
+      close?.addEventListener("click", () => {
+        menu.style.display = "none";
+      });
+    });
+  </script>
+  
   <body
     ><link rel="stylesheet" href="./style.css" /><div
       ><link href="./our-flock.css" rel="stylesheet" /><div
@@ -80,17 +96,20 @@
             </div
           ><div data-role="MobileMenu" class="our-flock-mobile-menu"
             ><div class="our-flock-container2"
-              ><span class="Card-Heading our-flock-heading">Logo</span
               ><div data-role="CloseMobileMenu" class="our-flock-close-menu"
                 ><svg viewBox="0 0 1024 1024" class="our-flock-icon3">
                   <path
                     d="M810 274l-238 238 238 238-60 60-238-238-238 238-60-60 238-238-238-238 60-60 238 238 238-238z"
-                  ></path></svg></div></div
+                  ></path>
+                </svg>
+              </div>
+            </div
             ><div class="our-flock-links-container2"
-              ><span class="our-flock-link16 Navbar-Link">About</span
-              ><span class="our-flock-link17 Navbar-Link">Experience</span
-              ><span class="our-flock-link18 Navbar-Link">Home</span
-              ><span class="Navbar-Link">Contact</span></div
+              ><a href="/index.html" class="our-flock-link10 Navbar-Link">HOME</a>
+            <a href="/about.html" class="our-flock-link11 Navbar-Link">ABOUT</a>
+            <a href="/our-flock.html" class="our-flock-link12 Navbar-Link">OUR FLOCK</a>
+            <a href="/faq.html" class="our-flock-link13 Navbar-Link">FAQ</a>
+            <a href="/contact.html" class="our-flock-link14 Navbar-Link">CONTACT</a></div
             ></div
           ></div
         ><div class="our-flock-layout3491 thq-section-padding"
