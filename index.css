@@ -86,6 +86,7 @@
   margin-right: var(--dl-layout-space-tripleunit);
 }
  
+/*
 .home-mobile-menu {
   top: 0px;
   left: 0px;
@@ -98,7 +99,8 @@
   flex-direction: column;
   background-color: #fff;
 }
- 
+*/ 
+
 .home-container2 {
   flex: 0 0 auto;
   width: 100%;
@@ -239,7 +241,7 @@ h1 {
   width: 100%;
   height: auto;
   display: flex;
-  padding: var(--dl-layout-space-fiveunits) var(--dl-layout-space-fiveunits) 0; /* No bottom padding */
+  padding: var(--dl-layout-space-threeunits);
   overflow: hidden;
   position: relative;
   align-items: center;
@@ -263,6 +265,7 @@ h1 {
   flex-shrink: 0;
   margin-left: var(--dl-layout-space-fourunits);
   justify-content: center;
+  padding: 24px 0; /* Adds 24px top and bottom padding, 0 left/right */
 }
  
 .home-logo {
@@ -412,7 +415,7 @@ h1 {
 }
 
 
-.home-links-mobile-menu {
+.home-mobile-menu {
   position: absolute;
   top: 60px; /* Adjust to your header height */
   left: 0;
@@ -421,6 +424,7 @@ h1 {
   z-index: 1000;
   padding: 16px;
   border-radius: 8px;
+  display: none;
   flex-direction: column;
   align-items: flex-start;
   justify-content: center;
