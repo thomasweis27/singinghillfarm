@@ -58,21 +58,23 @@
       href="https://unpkg.com/@teleporthq/teleport-custom-scripts/dist/style.css"
     />
   </head>
+
   <script>
     document.addEventListener("DOMContentLoaded", function () {
-  const burger = document.querySelector('[data-role="BurgerMenu"]');
-  const menu = document.querySelector('[data-role="MobileMenu"]');
-  const close = document.querySelector('[data-role="CloseMobileMenu"]');
-
-  burger?.addEventListener("click", () => {
-    menu.style.display = "flex";
-  });
-
-  close?.addEventListener("click", () => {
-    menu.style.display = "none";
-  });
-});
-  </script>  
+      const burger = document.querySelector('[data-role="BurgerMenu"]');
+      const menu = document.querySelector('[data-role="MobileMenu"]');
+      const close = document.querySelector('[data-role="CloseMobileMenu"]');
+  
+      burger?.addEventListener("click", () => {
+        menu.style.display = "flex";
+      });
+  
+      close?.addEventListener("click", () => {
+        menu.style.display = "none";
+      });
+    });
+  </script>
+  
   <body>
     <link rel="stylesheet" href="./style.css" />
     <div>
