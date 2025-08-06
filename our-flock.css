@@ -409,7 +409,21 @@
   align-items: center;
   flex-direction: column;
 }
- 
+
+/*center the logo for mobile*/
+@media (max-width: 479px) {
+.our-flock-content20 {
+  gap: 32px;
+  display: flex;
+  align-self: flex-start;
+  align-items: center;
+  flex-shrink: 0;
+  justify-content: center;
+}
+}
+
+/*Right-justify the logo for Desktop*/
+@media (min-width: 479px) {
 .our-flock-content20 {
   gap: 32px;
   display: flex;
@@ -418,7 +432,7 @@
   flex-shrink: 0;
   margin-left: var(--dl-layout-space-fourunits);
   justify-content: center;
-  padding: 24px 0; /* Adds 24px top and bottom padding, 0 left/right */
+}
 }
  
 .our-flock-logo {

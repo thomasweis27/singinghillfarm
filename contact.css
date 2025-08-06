@@ -371,6 +371,20 @@
   flex-direction: column;
 }
  
+/*center the logo for mobile*/
+@media (max-width: 479px) {
+.contact-content4 {
+  gap: 32px;
+  display: flex;
+  align-self: flex-start;
+  align-items: center;
+  flex-shrink: 0;
+  justify-content: center;
+}
+}
+
+/*Right-justify the logo for Desktop*/
+@media (min-width: 479px) {
 .contact-content4 {
   gap: 32px;
   display: flex;
@@ -379,6 +393,7 @@
   flex-shrink: 0;
   margin-left: var(--dl-layout-space-fourunits);
   justify-content: center;
+}
 }
  
 .contact-logo {
