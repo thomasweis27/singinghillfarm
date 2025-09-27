@@ -337,10 +337,9 @@
                 <span>Irish Hills, Michigan</span>
                 <a href="/contact.html" target="_blank" rel="noopener noreferrer" style="color: blue;"> Contact Us</a>
               </div>
-              </div>
-              <div class="footer-image-container">
-              <img src="public/flowers.png" alt="Footer Logo" class="footer-image">
             </div>
+            <div class="footer-image-container">
+              <img src="public/flowers.png" alt="Footer Logo" class="footer-image">
             </div>
           </div>
         </footer>
@@ -351,35 +350,37 @@
       src="https://unpkg.com/@teleporthq/teleport-custom-scripts"
     ></script>
     <script>
+      // FAQ toggle functionality
       document.querySelectorAll('.faq-question').forEach(button => {
-      button.addEventListener('click', () => {
-        const answer = button.nextElementSibling;
-        const icon = button.querySelector('.icon');
-        
-        answer.classList.toggle('open');
-        icon.textContent = answer.classList.contains('open') ? '−' : '+';
+        button.addEventListener('click', () => {
+          const answer = button.nextElementSibling;
+          const icon = button.querySelector('.icon');
+          
+          // Toggle the current FAQ
+          const isCurrentlyOpen = answer.classList.contains('open');
+          
+          if (isCurrentlyOpen) {
+            // Close the current FAQ
+            answer.classList.remove('open');
+            icon.textContent = '+';
+          } else {
+            // Open the current FAQ
+            answer.classList.add('open');
+            icon.textContent = '−';
+          }
+        });
       });
-    });
-    </script>
-    <script>
-      document.querySelectorAll('.faq-question').forEach(button => {
-      button.addEventListener('click', () => {
-        const allAnswers = document.querySelectorAll('.faq-answer');
-        const allIcons = document.querySelectorAll('.faq-question .icon');
 
-        const answer = button.nextElementSibling;
-        const icon = button.querySelector('.icon');
-
-        allAnswers.forEach(a => a.classList.remove('open'));
-        allIcons.forEach(i => i.textContent = '+');
-
-        const isOpen = answer.classList.contains('open');
-        if (!isOpen) {
-          answer.classList.add('open');
-          icon.textContent = '−';
+      // Video auto-restart functionality
+      document.addEventListener('DOMContentLoaded', function() {
+        const video = document.querySelector('.faq-video');
+        if (video) {
+          video.addEventListener('ended', function() {
+            this.currentTime = 0;
+            this.play();
+          });
         }
       });
-    });
     </script>        
   </body>
 </html>

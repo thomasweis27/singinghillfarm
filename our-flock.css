@@ -383,8 +383,10 @@
 }
  
 .our-flock-video {
-  width: 862px;
-  height: 464px;
+  width: 100%;
+  max-width: 862px;
+  height: auto;
+  aspect-ratio: 862 / 464;
   margin-bottom: var(--dl-layout-space-fourunits);
 }
  
@@ -429,9 +431,9 @@
   display: flex;
   align-self: flex-start;
   align-items: center;
-  flex-shrink: 0;
+  flex: 0 0 auto;
   margin-left: var(--dl-layout-space-fourunits);
-  justify-content: center;
+  justify-content: flex-start;
 }
 }
  
@@ -443,6 +445,7 @@
   align-items: flex-start;
   flex-shrink: 0;
   flex-direction: column;
+  padding: 24px 0; /* Adds 24px top and bottom padding, 0 left/right */
 }
  
 .our-flock-image1 {
@@ -511,9 +514,6 @@
   .our-flock-links-container1 {
     display: none;
   }
-  .our-flock-content20 {
-    flex-direction: column;
-  }
 }
  
 @media(max-width: 479px) {
@@ -547,62 +547,61 @@
   display: flex;
   flex-direction: row;
   align-items: center;
-  flex-wrap: wrap;
+  justify-content: space-between;
   width: 100%;
   padding: .5rem 0;
-  gap: 1rem; /* Optional: spacing between text and flower */
+  position: relative;
 }
 
 
-/* Make sure .home-content layout is not affected */
-.home-content {
+/* Make sure .our-flock-content20 layout is not affected */
+.our-flock-content20 {
   gap: 32px;
   display: flex;
   align-items: center;
-  justify-content: center;
-  margin-left: var(--dl-layout-space-fourunits);
+  justify-content: flex-start;
   flex-shrink: 0;
+  flex: 0 0 auto;
 }
 
-/* Footer image behavior */
+/* Footer image behavior - centered in the middle of the footer */
 .footer-image-container {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
   display: flex;
   align-items: center;
   justify-content: center;
-  flex-shrink: 0;
-  margin: 0; /* Remove negative margins */
-  padding: 0;
-  height: 100%;
+  z-index: 1;
 }
 
 .footer-image {
-  width: 450px;
+  width: 350px;
   height: auto;
   object-fit: contain;
   display: block;
 }
 
-/* Large screens: Centered */
+/* Large screens: Show centered flower */
 @media (min-width: 950px) {
   .footer-image-container {
     display: flex;
-    align-items: center;
-    justify-content: center;
-    flex: 1;
-    min-width: 250px;
-    padding-bottom: 20px
+  }
+  
+  .footer-image {
+    width: 350px;
   }
 }
 
-/* Medium screens: Left-aligned */
+/* Medium screens: Show centered flower */
 @media (min-width: 875px) and (max-width: 950px) {
   .footer-image-container {
     display: flex;
-    align-items: center;
-    justify-content: center;
-    flex: 1;
-    min-width: 250px;
-    padding-bottom: 20px
+  }
+  
+  .footer-image {
+    width: 300px;
   }
 }
 
