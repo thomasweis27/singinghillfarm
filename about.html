@@ -55,6 +55,8 @@
       rel="stylesheet"
       href="https://unpkg.com/@teleporthq/teleport-custom-scripts/dist/style.css"
     />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css"/>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
   </head>
   <script>
     document.addEventListener("DOMContentLoaded", function () {
@@ -348,5 +350,43 @@
     <script
       defer=""
       src="https://unpkg.com/@teleporthq/teleport-custom-scripts"
-    ></script></body
+    ></script>
+
+    <!-- Swiper Initialization and Styling -->
+    <style>
+      .swiper-button-prev,
+      .swiper-button-next {
+        color: rgb(255, 0, 0) !important; /* Blue arrows like on index page */
+      }
+    
+      .swiper-pagination-bullet {
+        background: rgb(255, 0, 0) !important; /* Inactive bullets */
+        opacity: 0.5 !important;
+      }
+    
+      .swiper-pagination-bullet-active {
+        background: rgb(255, 0, 0) !important; /* Active bullet */
+        opacity: 1 !important;
+      }
+    </style>
+
+    <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      const swiper = new Swiper('.about-slider', {
+        loop: true,
+        autoplay: {
+          delay: 5000,
+          disableOnInteraction: false,
+        },
+        navigation: {
+          nextEl: '.swiper-button-next',
+          prevEl: '.swiper-button-prev',
+        },
+        pagination: {
+          el: '.swiper-pagination',
+          clickable: true,
+        },
+      });
+    });
+    </script></body
 ></html>
