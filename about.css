@@ -896,7 +896,7 @@
   }
 }
 
-/*center the logo for mobile*/
+/*left-align the logo for mobile*/
 @media (max-width: 479px) {
 .about-content8 {
   gap: 32px;
@@ -904,7 +904,7 @@
   align-self: flex-start;
   align-items: center;
   flex-shrink: 0;
-  justify-content: center;
+  justify-content: flex-start;
 }
 }
 
