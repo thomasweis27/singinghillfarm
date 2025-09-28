@@ -525,6 +525,7 @@ head {
   display: flex;
   align-self: flex-start;
   align-items: center;
+  margin-left: var(--dl-layout-space-fourunits);
   flex-shrink: 0;
   justify-content: center;
 }

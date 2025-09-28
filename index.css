@@ -365,9 +365,6 @@ h1 {
   position: relative;
 }
 
-
-/* .home-content layout is now defined above with consistent behavior */
-
 /* Footer image behavior - centered in the middle of the footer */
 .footer-image-container {
   position: absolute;
